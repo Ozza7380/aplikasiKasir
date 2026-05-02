@@ -1,7 +1,7 @@
 import * as service from "../services/transactionService.js";
 import { ask } from "../utils/input";
 
-export async function handleAddTransaction() {
+export async function handleTransaction() {
     try {
         const raw = await ask("Format (id,qty;id,qty): ")
 

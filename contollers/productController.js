@@ -14,7 +14,7 @@ export async function handleAddProduct() {
         console.log("Eror:", err.message);
     }
 }
-export async function handleAddStock() {
+export async function handleUpdateStock() {
     try {
         const id = await ask("ID: ")
         const qty = Number(await ask("Qty: "))
@@ -26,7 +26,7 @@ export async function handleAddStock() {
     }
 }
 
-export async function handleAddPrice() {
+export async function handleUpdatePrice() {
     try {
         const id = await ask("ID: ")
         const price = Number(await ask("Harga baru: "))
@@ -38,6 +38,6 @@ export async function handleAddPrice() {
     }
 }
 
-export function handleAddProduct() {
+export function handleListProducts() {
     console.table(service.getProduct())
 }
