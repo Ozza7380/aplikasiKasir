@@ -1,5 +1,5 @@
 import * as repo from "../repositories/productRepository.js";
-
+//import * as "nama" = semua yang diimport dapat dipanggil sesuai dengan nama
 export function getProduct() {
     return repo.findAll();
 }
