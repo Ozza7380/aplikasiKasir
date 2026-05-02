@@ -27,7 +27,7 @@ export function createTransaction(items) {
         date: new Date().toISOString()
     }
 
-    transaction.push(transaction)
+    transactions.push(transaction)
 
     productRepo.saveAll(products)
     trxRepo.saveAll(transactions)

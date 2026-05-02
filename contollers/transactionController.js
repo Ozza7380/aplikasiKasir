@@ -1,11 +1,11 @@
 import * as service from "../services/transactionService.js";
-import { ask } from "../utils/input";
+import { ask } from "../utils/input.js";
 
 export async function handleTransaction() {
     try {
         const raw = await ask("Format (id,qty;id,qty): ")
 
-        const item = raw.split(";").map(str => {
+        const items = raw.split(";").map(str => {
             const [id, qty] = str.split(",");
             return { id: Number(id), qty: Number(qty) }
         })
@@ -13,7 +13,7 @@ export async function handleTransaction() {
         const trx = service.createTransaction(items)
         console.log("Transaksi:", trx)
     } catch (err) {
-        console.log("Eror:", err.message)
+        console.log("Eror:", err)
     }
 }
 
